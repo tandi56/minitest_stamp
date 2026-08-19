@@ -3,7 +3,7 @@ import requests
 from datetime import datetime
 
 def get_weather():
-    api_key = input("Masukkan API Key OpenWeatherMap Anda: ")
+    api_key = input("Masukkan API Key : ")
     
     city = "Jakarta"
     url = f"http://api.openweathermap.org/data/2.5/forecast?q={city}&appid={api_key}&units=metric"
@@ -36,5 +36,4 @@ def get_weather():
     except Exception as e:
         print(f"Error: {e}")
 
-if __name__ == "__main__":
-    get_weather()
+get_weather()

@@ -30,5 +30,4 @@ def generate_foobar():
             
     print(", ".join(result))
 
-if __name__ == "__main__":
-    generate_foobar()
+generate_foobar()
